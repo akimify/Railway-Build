@@ -2,8 +2,6 @@ name: Railway-Build
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 4 * * *'
 
 jobs:
   run_railway_build:
